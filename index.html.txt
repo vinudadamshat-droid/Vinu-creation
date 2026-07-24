@@ -1,0 +1,88 @@
+<main>
+  <section>
+    <div class="card hero">
+      <div class="intro">Hi — I'm Vinuda. I build accessible, performant web apps and attractive UIs.</div>
+      <div class="bio">I specialize in HTML, CSS, and JavaScript. I enjoy turning ideas into clean, responsive experiences with attention to UX and performance.</div>
+      <div class="cta">
+        <a class="btn" href="#contact">Hire me</a>
+        <a class="btn secondary" href="#projects">See projects</a>
+      </div>
+
+      <div class="skills" aria-label="skills">
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">React</span>
+        <span class="skill">Responsive</span>
+        <span class="skill">Accessibility</span>
+      </div>
+
+      <div id="projects" class="projects" style="margin-top:18px">
+        <div style="color:var(--muted);font-weight:700;margin-bottom:6px">Selected projects</div>
+
+        <article class="project" data-url="#">
+          <div class="thumb" aria-hidden="true"></div>
+          <div>
+            <h3>Portfolio Website</h3>
+            <div class="meta">Responsive SPA built with HTML/CSS/JS — Performance & accessibility focused</div>
+          </div>
+        </article>
+
+        <article class="project" data-url="#">
+          <div class="thumb" aria-hidden="true"></div>
+          <div>
+            <h3>Task Manager App</h3>
+            <div class="meta">Vanilla JS app with local storage, filters, and drag-and-drop</div>
+          </div>
+        </article>
+
+        <article class="project" data-url="#">
+          <div class="thumb" aria-hidden="true"></div>
+          <div>
+            <h3>E-commerce UI</h3>
+            <div class="meta">Pixel-perfect responsive UI prototype with accessible components</div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div id="about" class="card" style="margin-top:14px">
+      <h3 style="margin-bottom:8px">About</h3>
+      <p style="color:var(--muted)">I craft web interfaces that are usable, fast, and maintainable. I work with teams to turn product ideas into production-ready sites and components.</p>
+      <ul style="color:var(--muted);margin-top:10px">
+        <li>Focus: Frontend architecture, UI components, accessible forms</li>
+        <li>Tools: VS Code, Git, Chrome DevTools, Figma</li>
+        <li>Availability: Freelance & full-time opportunities</li>
+      </ul>
+    </div>
+  </section>
+
+  <aside>
+    <div class="card card-profile">
+      <div class="avatar">VD</div>
+      <div>
+        <div style="font-weight:700">Vinuda Damshath</div>
+        <div class="meta" style="margin-top:6px">Web Developer</div>
+        <div style="color:var(--muted);margin-top:10px;font-size:13px">Location: Remote</div>
+      </div>
+    </div>
+
+    <div class="card contact" id="contact" style="margin-top:12px">
+      <div style="font-weight:700;margin-bottom:8px">Contact</div>
+      <a href="mailto:vinuda@example.com">✉️ vinuda@example.com</a>
+      <a href="https://github.com/" target="_blank" rel="noopener">🐙 GitHub</a>
+      <a href="https://www.linkedin.com/" target="_blank" rel="noopener">🔗 LinkedIn</a>
+    </div>
+
+    <div class="card" style="margin-top:12px;text-align:center">
+      <div style="font-weight:700">Download CV</div>
+      <a class="btn" href="#" style="margin-top:10px;display:inline-block">Download PDF</a>
+    </div>
+  </aside>
+</main>
+
+<footer>© <span id="year"></span> Vinuda Damshath — Built with HTML • CSS • JS</footer>
+
+
+
+
